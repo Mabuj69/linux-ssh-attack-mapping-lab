@@ -1,0 +1,201 @@
+2026-11-16T00:06:46+00:00 app01 sshd[18229]: Accepted password for lam from 10.1.4.17 port 45273 ssh2
+2026-11-16T00:06:47+00:00 app01 sshd[18229]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T00:07:33+00:00 db01 sshd[13866]: Accepted password for thao from 10.1.4.15 port 35180 ssh2
+2026-11-16T00:07:34+00:00 db01 sshd[13866]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T00:08:01+00:00 app01 sshd[18229]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T00:08:48+00:00 db01 sshd[13866]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T00:26:22+00:00 app01 sshd[17209]: Accepted password for binh from 10.1.4.16 port 51407 ssh2
+2026-11-16T00:26:23+00:00 app01 sshd[17209]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T00:27:37+00:00 app01 sshd[17209]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T00:37:35+00:00 db01 sshd[4933]: Accepted password for thao from 10.1.4.15 port 37957 ssh2
+2026-11-16T00:37:36+00:00 db01 sshd[4933]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T00:38:50+00:00 db01 sshd[4933]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T01:00:00+00:00 app01 sshd[17505]: Failed password for svc_monitor from 10.1.3.9 port 48165 ssh2
+2026-11-16T01:01:00+00:00 app01 sshd[15566]: Failed password for svc_monitor from 10.1.3.9 port 53938 ssh2
+2026-11-16T01:01:38+00:00 db01 sshd[18007]: Accepted password for binh from 10.1.4.16 port 46559 ssh2
+2026-11-16T01:01:39+00:00 db01 sshd[18007]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T01:02:00+00:00 app01 sshd[17372]: Failed password for svc_monitor from 10.1.3.9 port 58916 ssh2
+2026-11-16T01:02:53+00:00 db01 sshd[18007]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T01:03:00+00:00 app01 sshd[19736]: Failed password for svc_monitor from 10.1.3.9 port 37957 ssh2
+2026-11-16T01:04:00+00:00 app01 sshd[7792]: Failed password for svc_monitor from 10.1.3.9 port 48595 ssh2
+2026-11-16T01:05:00+00:00 app01 sshd[5838]: Failed password for svc_monitor from 10.1.3.9 port 53231 ssh2
+2026-11-16T01:06:00+00:00 app01 sshd[11875]: Failed password for svc_monitor from 10.1.3.9 port 50161 ssh2
+2026-11-16T01:07:44+00:00 dev01 sshd[7752]: Accepted password for thao from 10.1.4.15 port 33796 ssh2
+2026-11-16T01:07:45+00:00 dev01 sshd[7752]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T01:08:59+00:00 dev01 sshd[7752]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T01:10:21+00:00 app01 sshd[7378]: Accepted password for binh from 10.1.4.16 port 51519 ssh2
+2026-11-16T01:10:22+00:00 app01 sshd[7378]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T01:11:36+00:00 app01 sshd[7378]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T01:12:51+00:00 app01 sshd[10173]: Failed password for thao from 10.1.4.15 port 59291 ssh2
+2026-11-16T01:14:44+00:00 dev01 sshd[14197]: Accepted password for binh from 10.1.4.16 port 55041 ssh2
+2026-11-16T01:14:45+00:00 dev01 sshd[14197]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T01:15:59+00:00 dev01 sshd[14197]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T01:19:47+00:00 db01 sshd[12796]: Failed password for binh from 10.1.4.16 port 48034 ssh2
+2026-11-16T01:59:45+00:00 db01 sshd[19102]: Accepted password for lam from 10.1.4.17 port 41066 ssh2
+2026-11-16T01:59:46+00:00 db01 sshd[19102]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T02:01:00+00:00 db01 sshd[19102]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T02:03:29+00:00 app01 sshd[12599]: Accepted password for lam from 10.1.4.17 port 42450 ssh2
+2026-11-16T02:03:30+00:00 app01 sshd[12599]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T02:04:44+00:00 app01 sshd[12599]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T02:16:31+00:00 db01 sshd[11065]: Accepted password for lam from 10.1.4.17 port 38339 ssh2
+2026-11-16T02:16:32+00:00 db01 sshd[11065]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T02:17:46+00:00 db01 sshd[11065]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T02:23:45+00:00 app01 sshd[12138]: Accepted password for lam from 10.1.4.17 port 51694 ssh2
+2026-11-16T02:23:46+00:00 app01 sshd[12138]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T02:25:00+00:00 app01 sshd[12138]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T02:38:51+00:00 dev01 sshd[5383]: Failed password for thao from 10.1.4.15 port 49167 ssh2
+2026-11-16T02:47:55+00:00 db01 sshd[6542]: Accepted password for thao from 10.1.4.15 port 55893 ssh2
+2026-11-16T02:47:56+00:00 db01 sshd[6542]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T02:49:10+00:00 db01 sshd[6542]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T02:58:31+00:00 dev01 sshd[5914]: Failed password for anh from 10.8.0.4 port 42781 ssh2
+2026-11-16T02:59:06+00:00 dev01 sshd[6120]: Failed password for anh from 10.8.0.4 port 50010 ssh2
+2026-11-16T02:59:41+00:00 dev01 sshd[14276]: Failed password for anh from 10.8.0.4 port 50080 ssh2
+2026-11-16T03:00:22+00:00 dev01 sshd[6296]: Failed password for anh from 10.8.0.4 port 43806 ssh2
+2026-11-16T03:01:10+00:00 dev01 sshd[8735]: Failed password for anh from 10.8.0.4 port 35665 ssh2
+2026-11-16T03:01:29+00:00 dev01 sshd[12389]: Accepted password for anh from 10.8.0.4 port 33268 ssh2
+2026-11-16T03:01:30+00:00 dev01 sshd[12389]: pam_unix(sshd:session): session opened for user anh by (uid=0)
+2026-11-16T03:02:04+00:00 dev01 sudo: anh : TTY=pts/1 ; PWD=/home/anh ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+2026-11-16T03:02:44+00:00 dev01 sshd[12389]: pam_unix(sshd:session): session closed for user anh
+2026-11-16T03:15:50+00:00 dev01 sshd[7671]: Failed password for lam from 10.1.4.17 port 33590 ssh2
+2026-11-16T03:16:46+00:00 app01 sshd[9517]: Accepted password for binh from 10.1.4.16 port 57271 ssh2
+2026-11-16T03:16:47+00:00 app01 sshd[9517]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T03:18:01+00:00 app01 sshd[9517]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T03:59:27+00:00 app01 sshd[9574]: Accepted password for lam from 10.1.4.17 port 35892 ssh2
+2026-11-16T03:59:28+00:00 app01 sshd[9574]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T04:00:42+00:00 app01 sshd[9574]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T04:35:48+00:00 db01 sshd[3291]: Accepted password for lam from 10.1.4.17 port 40008 ssh2
+2026-11-16T04:35:49+00:00 db01 sshd[3291]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T04:36:03+00:00 db01 sshd[19227]: Accepted password for binh from 10.1.4.16 port 57736 ssh2
+2026-11-16T04:36:04+00:00 db01 sshd[19227]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T04:37:03+00:00 db01 sshd[3291]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T04:37:18+00:00 db01 sshd[19227]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T04:38:37+00:00 app01 sshd[6294]: Accepted password for binh from 10.1.4.16 port 37921 ssh2
+2026-11-16T04:38:38+00:00 app01 sshd[6294]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T04:39:52+00:00 app01 sshd[6294]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T04:58:03+00:00 dev01 sshd[6363]: Accepted password for binh from 10.1.4.16 port 49082 ssh2
+2026-11-16T04:58:04+00:00 dev01 sshd[6363]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T04:59:18+00:00 dev01 sshd[6363]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T05:12:11+00:00 app01 sshd[7587]: Accepted password for thao from 10.1.4.15 port 37632 ssh2
+2026-11-16T05:12:12+00:00 app01 sshd[7587]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T05:13:26+00:00 app01 sshd[7587]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T05:16:54+00:00 dev01 sshd[18381]: Accepted password for binh from 10.1.4.16 port 52503 ssh2
+2026-11-16T05:16:55+00:00 dev01 sshd[18381]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T05:18:09+00:00 dev01 sshd[18381]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T05:25:39+00:00 db01 sshd[14744]: Accepted password for binh from 10.1.4.16 port 34167 ssh2
+2026-11-16T05:25:40+00:00 db01 sshd[14744]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T05:26:54+00:00 db01 sshd[14744]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T05:43:31+00:00 dev01 sshd[3690]: Accepted password for thao from 10.1.4.15 port 33765 ssh2
+2026-11-16T05:43:32+00:00 dev01 sshd[3690]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T05:44:46+00:00 dev01 sshd[3690]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T05:51:45+00:00 db01 sshd[5169]: Accepted password for lam from 10.1.4.17 port 44937 ssh2
+2026-11-16T05:51:46+00:00 db01 sshd[5169]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T05:53:00+00:00 db01 sshd[5169]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T06:00:11+00:00 db01 sshd[14460]: Failed password for linh from 10.8.0.22 port 53238 ssh2
+2026-11-16T06:00:20+00:00 db01 sshd[5282]: Failed password for linh from 10.8.0.22 port 36793 ssh2
+2026-11-16T06:00:38+00:00 db01 sshd[3415]: Failed password for linh from 10.8.0.22 port 57542 ssh2
+2026-11-16T06:01:00+00:00 db01 sshd[17010]: Failed password for linh from 10.8.0.22 port 35216 ssh2
+2026-11-16T06:01:20+00:00 db01 sshd[5538]: Failed password for linh from 10.8.0.22 port 41796 ssh2
+2026-11-16T06:01:23+00:00 db01 sshd[8782]: Accepted password for linh from 10.1.4.30 port 59562 ssh2
+2026-11-16T06:01:24+00:00 db01 sshd[8782]: pam_unix(sshd:session): session opened for user linh by (uid=0)
+2026-11-16T06:01:32+00:00 db01 sshd[9216]: Accepted password for linh from 10.8.0.22 port 36237 ssh2
+2026-11-16T06:01:33+00:00 db01 sshd[9216]: pam_unix(sshd:session): session opened for user linh by (uid=0)
+2026-11-16T06:02:07+00:00 db01 sudo: linh : TTY=pts/1 ; PWD=/home/linh ; USER=root ; COMMAND=/usr/bin/id
+2026-11-16T06:02:38+00:00 db01 sshd[8782]: pam_unix(sshd:session): session closed for user linh
+2026-11-16T06:02:47+00:00 db01 sshd[9216]: pam_unix(sshd:session): session closed for user linh
+2026-11-16T06:28:48+00:00 dev01 sshd[8161]: Accepted password for lam from 10.1.4.17 port 37838 ssh2
+2026-11-16T06:28:49+00:00 dev01 sshd[8161]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T06:30:03+00:00 dev01 sshd[8161]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T06:36:49+00:00 app01 sshd[17544]: Accepted password for thao from 10.1.4.15 port 53246 ssh2
+2026-11-16T06:36:50+00:00 app01 sshd[17544]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T06:38:04+00:00 app01 sshd[17544]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T07:06:15+00:00 dev01 sshd[11993]: Accepted password for thao from 10.1.4.15 port 36940 ssh2
+2026-11-16T07:06:16+00:00 dev01 sshd[11993]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T07:07:30+00:00 dev01 sshd[11993]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T07:11:44+00:00 app01 sshd[11339]: Failed password for binh from 10.1.4.16 port 58669 ssh2
+2026-11-16T07:16:10+00:00 app01 sshd[3813]: Accepted password for binh from 10.1.4.16 port 48213 ssh2
+2026-11-16T07:16:11+00:00 app01 sshd[3813]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T07:17:25+00:00 app01 sshd[3813]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T07:23:04+00:00 app01 sshd[17492]: Accepted password for binh from 10.1.4.16 port 58228 ssh2
+2026-11-16T07:23:05+00:00 app01 sshd[17492]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T07:24:19+00:00 app01 sshd[17492]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T07:24:43+00:00 db01 sshd[2248]: Accepted password for thao from 10.1.4.15 port 41511 ssh2
+2026-11-16T07:24:44+00:00 db01 sshd[2248]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T07:25:58+00:00 db01 sshd[2248]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T07:26:08+00:00 dev01 sshd[16984]: Accepted password for thao from 10.1.4.15 port 56952 ssh2
+2026-11-16T07:26:09+00:00 dev01 sshd[16984]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T07:27:23+00:00 dev01 sshd[16984]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T07:29:44+00:00 dev01 sshd[11642]: Accepted password for thao from 10.1.4.15 port 46574 ssh2
+2026-11-16T07:29:45+00:00 dev01 sshd[11642]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T07:30:59+00:00 dev01 sshd[11642]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T07:39:34+00:00 db01 sshd[8858]: Accepted password for thao from 10.1.4.15 port 52341 ssh2
+2026-11-16T07:39:35+00:00 db01 sshd[8858]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T07:40:49+00:00 db01 sshd[8858]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T07:54:08+00:00 db01 sshd[13254]: Failed password for binh from 10.1.4.16 port 39633 ssh2
+2026-11-16T07:56:09+00:00 app01 sshd[13939]: Accepted password for lam from 10.1.4.17 port 46733 ssh2
+2026-11-16T07:56:10+00:00 app01 sshd[13939]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T07:57:24+00:00 app01 sshd[13939]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T08:14:00+00:00 app01 sshd[19818]: Accepted password for binh from 10.1.4.16 port 39063 ssh2
+2026-11-16T08:14:01+00:00 app01 sshd[19818]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T08:15:15+00:00 app01 sshd[19818]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T08:28:48+00:00 dev01 sshd[9968]: Accepted password for lam from 10.1.4.17 port 37749 ssh2
+2026-11-16T08:28:49+00:00 dev01 sshd[9968]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T08:30:03+00:00 dev01 sshd[9968]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T08:30:06+00:00 dev01 sshd[4405]: Accepted password for binh from 10.1.4.16 port 45365 ssh2
+2026-11-16T08:30:07+00:00 dev01 sshd[4405]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T08:31:21+00:00 dev01 sshd[4405]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T08:31:25+00:00 dev01 sshd[12785]: Accepted password for lam from 10.1.4.17 port 45601 ssh2
+2026-11-16T08:31:26+00:00 dev01 sshd[12785]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T08:31:48+00:00 dev01 sshd[3501]: Accepted password for binh from 10.1.4.16 port 46440 ssh2
+2026-11-16T08:31:49+00:00 dev01 sshd[3501]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T08:32:40+00:00 dev01 sshd[12785]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T08:33:03+00:00 dev01 sshd[3501]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T09:30:18+00:00 app01 sshd[18261]: Failed password for binh from 10.1.4.16 port 55364 ssh2
+2026-11-16T09:56:22+00:00 dev01 sshd[15756]: Failed password for thao from 10.1.4.15 port 51731 ssh2
+2026-11-16T10:04:48+00:00 db01 sshd[13641]: Failed password for binh from 10.1.4.16 port 51683 ssh2
+2026-11-16T10:27:14+00:00 dev01 sshd[3416]: Accepted password for thao from 10.1.4.15 port 39856 ssh2
+2026-11-16T10:27:15+00:00 dev01 sshd[3416]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T10:28:29+00:00 dev01 sshd[3416]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T10:58:08+00:00 dev01 sshd[19886]: Accepted password for thao from 10.1.4.15 port 56958 ssh2
+2026-11-16T10:58:09+00:00 dev01 sshd[19886]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T10:59:23+00:00 dev01 sshd[19886]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T11:25:51+00:00 dev01 sshd[3757]: Accepted password for binh from 10.1.4.16 port 55844 ssh2
+2026-11-16T11:25:52+00:00 dev01 sshd[3757]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T11:27:06+00:00 dev01 sshd[3757]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T11:39:17+00:00 db01 sshd[19687]: Accepted password for lam from 10.1.4.17 port 49554 ssh2
+2026-11-16T11:39:18+00:00 db01 sshd[19687]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T11:40:32+00:00 db01 sshd[19687]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T11:50:12+00:00 db01 sshd[14122]: Accepted password for thao from 10.1.4.15 port 44977 ssh2
+2026-11-16T11:50:13+00:00 db01 sshd[14122]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T11:51:27+00:00 db01 sshd[14122]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T11:53:40+00:00 db01 sshd[13443]: Accepted password for binh from 10.1.4.16 port 45704 ssh2
+2026-11-16T11:53:41+00:00 db01 sshd[13443]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T11:54:55+00:00 db01 sshd[13443]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T12:08:47+00:00 dev01 sshd[13156]: Failed password for binh from 10.1.4.16 port 38047 ssh2
+2026-11-16T12:24:00+00:00 db01 sshd[16797]: Accepted password for lam from 10.1.4.17 port 53064 ssh2
+2026-11-16T12:24:01+00:00 db01 sshd[16797]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T12:25:15+00:00 db01 sshd[16797]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T12:29:32+00:00 db01 sshd[3474]: Accepted password for lam from 10.1.4.17 port 36753 ssh2
+2026-11-16T12:29:33+00:00 db01 sshd[3474]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T12:30:47+00:00 db01 sshd[3474]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T12:34:05+00:00 app01 sshd[13507]: Accepted password for binh from 10.1.4.16 port 56969 ssh2
+2026-11-16T12:34:06+00:00 app01 sshd[13507]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T12:35:20+00:00 app01 sshd[13507]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T12:39:19+00:00 dev01 sshd[4428]: Accepted password for thao from 10.1.4.15 port 35083 ssh2
+2026-11-16T12:39:20+00:00 dev01 sshd[4428]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T12:40:34+00:00 dev01 sshd[4428]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T13:23:05+00:00 app01 sshd[11632]: Failed password for binh from 10.1.4.16 port 38269 ssh2
+2026-11-16T13:24:27+00:00 app01 sshd[2761]: Accepted password for thao from 10.1.4.15 port 44394 ssh2
+2026-11-16T13:24:28+00:00 app01 sshd[2761]: pam_unix(sshd:session): session opened for user thao by (uid=0)
+2026-11-16T13:25:42+00:00 app01 sshd[2761]: pam_unix(sshd:session): session closed for user thao
+2026-11-16T13:36:11+00:00 db01 sshd[7770]: Accepted password for binh from 10.1.4.16 port 42571 ssh2
+2026-11-16T13:36:12+00:00 db01 sshd[7770]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T13:37:26+00:00 db01 sshd[7770]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T13:48:10+00:00 db01 sshd[19413]: Accepted password for lam from 10.1.4.17 port 42575 ssh2
+2026-11-16T13:48:11+00:00 db01 sshd[19413]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T13:49:25+00:00 db01 sshd[19413]: pam_unix(sshd:session): session closed for user lam
+2026-11-16T13:57:13+00:00 app01 sshd[8914]: Accepted password for binh from 10.1.4.16 port 53241 ssh2
+2026-11-16T13:57:14+00:00 app01 sshd[8914]: pam_unix(sshd:session): session opened for user binh by (uid=0)
+2026-11-16T13:58:28+00:00 app01 sshd[8914]: pam_unix(sshd:session): session closed for user binh
+2026-11-16T14:31:39+00:00 app01 sshd[2355]: Accepted password for lam from 10.1.4.17 port 55002 ssh2
+2026-11-16T14:31:40+00:00 app01 sshd[2355]: pam_unix(sshd:session): session opened for user lam by (uid=0)
+2026-11-16T14:32:54+00:00 app01 sshd[2355]: pam_unix(sshd:session): session closed for user lam
