@@ -1,7 +1,5 @@
 # Ghi chép điều tra log SSH ngày 16 và 17 tháng 11 năm 2026
 
-Thời gian trong bài dùng múi giờ UTC. Các lệnh đọc [log và bảng dữ liệu giả lập](../data/) trong thư mục `data`. Phần [nguồn ảnh](../data/README.md#ảnh-terminal) ghi rõ bốn ảnh gốc và bảy ảnh chụp khi chạy lại lệnh để kiểm chứng.
-
 ## 1. Đếm lần đăng nhập thất bại theo máy đích, tài khoản và IP nguồn
 
 ```sh
